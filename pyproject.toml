@@ -23,10 +23,10 @@ dependencies = [
 [project.optional-dependencies]
 dev = [
     "mkdocs==1.6.1",
-    "mkdocs-include-markdown-plugin==7.1.5",
+    "mkdocs-include-markdown-plugin==7.1.8",
     "mkdocs-jupyter==0.25.1",
     "mkdocs-exclude==1.0.2",
-    "mkdocs-material==9.6.12",
+    "mkdocs-material==9.7.7",
     "python-markdown-math==0.9",
     "ruff",
     "pre-commit",
