@@ -151,7 +151,7 @@ fast-array-utils[accel,sparse]==1.5.1
     #   squidpy
 fastjsonschema==2.22.3
     # via nbformat
-filelock==4.2.9
+filelock==4.3.0
     # via
     #   python-discovery
     #   torch
@@ -330,11 +330,11 @@ mkdocs-exclude==1.0.2
     # via recode_st (pyproject.toml)
 mkdocs-get-deps==0.2.2
     # via mkdocs
-mkdocs-include-markdown-plugin==7.1.5
+mkdocs-include-markdown-plugin==7.1.8
     # via recode_st (pyproject.toml)
 mkdocs-jupyter==0.25.1
     # via recode_st (pyproject.toml)
-mkdocs-material==9.6.12
+mkdocs-material==9.7.7
     # via
     #   mkdocs-jupyter
     #   recode_st (pyproject.toml)
@@ -403,7 +403,7 @@ numba==0.68.1
     #   xarray-spatial
 numba-progress==1.2.0
     # via squidpy
-numcodecs==0.17.1
+numcodecs==0.15.2
     # via zarr
 numpy==2.5.4
     # via
@@ -532,7 +532,7 @@ patsy==1.0.3
     #   statsmodels
 pexpect==4.9.0
     # via ipython
-pillow==11.3.0
+pillow==13.0.0
     # via
     #   centrosome
     #   imageio
@@ -607,7 +607,7 @@ pygments==2.21.0
     #   nbconvert
     #   pytest
     #   rich
-pymdown-extensions==10.21.3
+pymdown-extensions==11.0.1
     # via mkdocs-material
 pynndescent==0.6.0
     # via
@@ -814,7 +814,7 @@ toolz==1.2.0
     #   partd
 torch==2.15.0
     # via recode_st (pyproject.toml)
-tornado==6.6
+tornado==6.6.1
     # via
     #   distributed
     #   ipykernel
@@ -889,7 +889,7 @@ virtualenv==21.15.6
     # via pre-commit
 watchdog==7.1.0
     # via mkdocs
-wcmatch==12.0.1
+wcmatch==13.0
     # via mkdocs-include-markdown-plugin
 wcwidth==0.9.4
     # via prompt-toolkit

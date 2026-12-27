@@ -132,7 +132,7 @@ fasteners==0.19
     # via zarr
 fastjsonschema==2.21.1
     # via nbformat
-filelock==3.18.0
+filelock==4.3.0
     # via
     #   torch
     #   virtualenv
@@ -297,11 +297,11 @@ mkdocs-exclude==1.0.2
     # via recode_st (pyproject.toml)
 mkdocs-get-deps==0.2.0
     # via mkdocs
-mkdocs-include-markdown-plugin==7.1.5
+mkdocs-include-markdown-plugin==7.1.8
     # via recode_st (pyproject.toml)
 mkdocs-jupyter==0.25.1
     # via recode_st (pyproject.toml)
-mkdocs-material==9.6.12
+mkdocs-material==9.7.7
     # via
     #   mkdocs-jupyter
     #   recode_st (pyproject.toml)
@@ -356,7 +356,7 @@ numba==0.61.2
     #   squidpy
     #   umap-learn
     #   xarray-spatial
-numcodecs==0.15.1
+numcodecs==0.15.2
     # via zarr
 numpy==2.2.6
     # via
@@ -475,7 +475,7 @@ persim==0.3.8
     # via ripser
 pexpect==4.9.0
     # via ipython
-pillow==11.2.1
+pillow==13.0.0
     # via
     #   imageio
     #   matplotlib
@@ -539,7 +539,7 @@ pygments==2.19.1
     #   nbconvert
     #   pytest
     #   rich
-pymdown-extensions==10.15
+pymdown-extensions==11.0.1
     # via mkdocs-material
 pynndescent==0.5.13
     # via
@@ -716,7 +716,7 @@ toolz==1.0.0
     #   partd
 torch==2.7.1
     # via recode_st (pyproject.toml)
-tornado==6.5.1
+tornado==6.6.1
     # via
     #   ipykernel
     #   jupyter-client
@@ -771,7 +771,7 @@ virtualenv==20.31.2
     # via pre-commit
 watchdog==6.0.0
     # via mkdocs
-wcmatch==10.0
+wcmatch==13.0
     # via mkdocs-include-markdown-plugin
 wcwidth==0.2.13
     # via prompt-toolkit
